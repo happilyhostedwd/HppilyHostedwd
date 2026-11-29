@@ -1,0 +1,709 @@
+
+/* =========================================
+   HAPPILY HOSTED - OUR DESIGNS
+   Full Width Wedding Portfolio
+========================================= */
+
+:root {
+    --brown: #513c30;
+    --brown-light: #796052;
+
+    --white: #ffffff;
+    --ivory: #faf7f3;
+
+    --sage: #A5DDAA;
+    --sage-light: #dff0dd;
+    --sage-hover: #8bcf94;
+
+    --blush: #c9a58a;
+    --border: #eee8e2;
+}
+
+/* =========================================
+   GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: #B5E2B4;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #B5E2B4;
+    color: var(--brown);
+    font-family: Georgia, serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* SCROLLBAR */
+
+body {
+    scrollbar-color: #8bcf94 #B5E2B4;
+}
+
+body::-webkit-scrollbar {
+    width: 12px;
+}
+
+body::-webkit-scrollbar-track {
+    background: #B5E2B4;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: #8bcf94;
+    border-radius: 10px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+    background: #79bd83;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.site-header {
+    width: 100%;
+    min-height: 60px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 8px clamp(20px, 8vw, 140px);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: var(--brown);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--blush);
+    font-size: 29px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.main-nav a {
+    color: var(--brown);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 0;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    border-bottom: 1px solid var(--blush);
+}
+
+/* =========================================
+   MAIN COLLECTION BACKGROUND
+========================================= */
+
+.container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+
+    padding: 0 clamp(22px, 2.3vw, 40px);
+
+    background: linear-gradient(
+        135deg,
+        #A5DDAA 0%,
+        #B5E2B4 48%,
+        #DFF0DD 100%
+    );
+}
+
+/* =========================================
+   INTRODUCTION - FLORAL BACKGROUND
+========================================= */
+
+.intro {
+    width: calc(100% + 2 * clamp(22px, 2.3vw, 40px));
+
+    margin: 0 0 40px;
+    margin-left: calc(-1 * clamp(22px, 2.3vw, 40px));
+
+    padding: 70px 25px;
+
+    background-image: url(
+        "https://i.postimg.cc/Y0VY46DF/White-Lily-Floral-Bokeh-Banner.png"
+    );
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+}
+
+.intro .eyebrow {
+    color: var(--brown);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 17px;
+}
+
+.intro h2 {
+    font-size: clamp(38px, 4vw, 52px);
+    font-weight: normal;
+    color: var(--brown);
+}
+
+.intro > p:last-child {
+    color: var(--brown-light);
+    font-size: 15px;
+    font-style: italic;
+    margin: 15px auto 0;
+    max-width: 750px;
+}
+
+/* =========================================
+   BUSINESS WEBSITE CARD
+========================================= */
+
+.business-card {
+    max-width: 1500px;
+    margin: 0 auto 75px;
+
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    padding: 35px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.business-card h3 {
+    font-size: 27px;
+    font-weight: normal;
+    color: var(--brown);
+}
+
+.business-card p:not(.eyebrow) {
+    color: var(--brown-light);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+/* =========================================
+   OUTLINE BUTTON
+========================================= */
+
+.outline-button {
+    display: inline-block;
+
+    border: 1px solid var(--brown-light);
+    background: transparent;
+    color: var(--brown-light);
+
+    text-decoration: none;
+    padding: 13px 25px;
+
+    font-size: 13px;
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+.outline-button:hover {
+    background: var(--brown-light);
+    color: var(--white);
+}
+
+/* =========================================
+   TEMPLATE SECTION - IVORY BACKGROUND
+========================================= */
+
+.templates {
+    width: 100%;
+    max-width: none;
+
+    margin: 0 auto 40px;
+
+    padding: 35px;
+
+    background: var(--ivory);
+}
+
+/* =========================================
+   TEMPLATE SECTION HEADING
+========================================= */
+
+.section-heading {
+    width: 100%;
+    margin: 0 auto 28px;
+    padding: 5px 0 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 15px;
+}
+
+.section-heading h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: normal;
+    color: var(--brown);
+}
+
+.section-heading .eyebrow {
+    color: var(--brown);
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.template-count {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--brown-light);
+    padding-bottom: 8px;
+    white-space: nowrap;
+}
+
+/* =========================================
+   TEMPLATE GRID
+========================================= */
+
+.template-grid {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* =========================================
+   TEMPLATE CARDS
+========================================= */
+
+.template-card {
+    background: var(--white);
+    border: 1px solid rgba(81, 60, 48, 0.08);
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(81, 60, 48, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.template-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(81, 60, 48, 0.12);
+}
+
+/* =========================================
+   TEMPLATE PREVIEWS
+========================================= */
+
+.preview {
+    width: 100%;
+    aspect-ratio: 1.75 / 1;
+    min-height: 260px;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    overflow: hidden;
+
+    text-decoration: none !important;
+    color: inherit;
+}
+
+/* REMOVE ALL PREVIEW UNDERLINES */
+
+.preview:link,
+.preview:visited,
+.preview:hover,
+.preview:active,
+.preview h3,
+.preview span {
+    text-decoration: none !important;
+}
+
+/* TEMPLATE ONE */
+
+/* TEMPLATE ONE - EVERMORE */
+.preview-one {
+    background-color: #f1eee7;
+    background-image: url("https://i.postimg.cc/WbDxddXv/Golden-Hour-Mountain-Meadow-Kiss.png");
+
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* TEMPLATE TWO */
+
+.preview-two {
+    background-color: #f8d9d5;
+
+    background-image: url(
+        "https://i.postimg.cc/nVSys5CC/Peach-Blooms-and-Eucalyptus-Corners.png"
+    );
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* =========================================
+   PREVIEW TEXT
+========================================= */
+
+.preview-content {
+    position: relative;
+    z-index: 2;
+    padding: 15px;
+}
+
+.preview-small {
+    display: block;
+
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    color: var(--brown-light);
+    margin-bottom: 12px;
+}
+
+.preview-content h3 {
+    font-size: clamp(30px, 3vw, 46px);
+    font-weight: normal;
+    color: var(--brown);
+}
+
+.preview-one .preview-content h3 {
+    color: #FFF8F0;
+}
+
+.preview-one .preview-content span{
+    color: #FFF8F0;
+}
+
+.preview-two .preview-content h3 {
+    color: #0a0101;
+}
+
+.preview-date {
+    display: block;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    color: var(--brown-light);
+    margin-top: 15px;
+}
+
+/* =========================================
+   PREVIEW LABELS
+========================================= */
+
+.preview-label {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+
+    background: rgba(255, 255, 255, 0.94);
+    padding: 8px 12px;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+
+    color: var(--brown);
+}
+
+.preview-bottom {
+    position: absolute;
+    bottom: 15px;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    color: var(--brown-light);
+}
+
+/* =========================================
+   TEMPLATE DETAILS
+========================================= */
+
+.card-content {
+    padding: 28px;
+    background: var(--white);
+}
+
+.card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.card-title h3 {
+    font-size: clamp(20px, 2vw, 27px);
+    font-weight: normal;
+    color: var(--brown);
+}
+
+.card-content > p {
+    color: var(--brown-light);
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    margin: 13px 0 23px;
+}
+
+/* =========================================
+   TEMPLATE STATUS
+========================================= */
+
+.status {
+    color: #66866a;
+    background: #edf6ed;
+
+    padding: 6px 10px;
+
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+/* =========================================
+   TEMPLATE BUTTONS
+========================================= */
+
+.view-button {
+    display: block;
+    text-align: center;
+
+    padding: 15px;
+
+    background: var(--brown-light);
+    color: var(--white);
+
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+
+    transition: 0.3s ease;
+}
+
+.view-button:hover {
+    background: var(--sage);
+    color: var(--brown);
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.closing {
+    width: 100%;
+    text-align: center;
+
+    padding: 75px 20px;
+    background: var(--ivory);
+}
+
+.closing p {
+    font-size: 28px;
+    color: var(--brown);
+    margin-bottom: 15px;
+}
+
+.closing a {
+    color: var(--brown-light);
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.closing a:hover {
+    color: var(--blush);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    width: 100%;
+    text-align: center;
+
+    padding: 30px;
+    background: var(--white);
+
+    border-top: 1px solid var(--border);
+}
+
+footer p {
+    font-size: 20px;
+    color: var(--brown);
+}
+
+footer span {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--brown-light);
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 800px) {
+
+    .site-header {
+        padding: 12px 20px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .main-nav {
+        gap: 25px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .container {
+        padding: 0 18px;
+    }
+
+    .intro {
+        width: calc(100% + 36px);
+        margin-left: -18px;
+        margin-bottom: 25px;
+        padding: 55px 20px;
+
+        background-position: center;
+    }
+
+    .intro h2 {
+        font-size: 36px;
+    }
+
+    .business-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+        margin-bottom: 50px;
+    }
+
+    .templates {
+        margin: 0 auto 15px;
+        padding: 25px 20px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+        margin-bottom: 22px;
+    }
+
+    .template-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .preview {
+        aspect-ratio: 1.5 / 1;
+        min-height: 230px;
+    }
+
+    .card-content {
+        padding: 22px;
+    }
+
+    .closing {
+        padding: 55px 18px;
+    }
+
+    .closing p {
+        font-size: 22px;
+    }
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 400px) {
+
+    .main-nav {
+        gap: 18px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .intro h2 {
+        font-size: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .preview {
+        min-height: 200px;
+    }
+
+    .card-title {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,187 @@
+
+/* GENERAL PAGE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f8cecc;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px 20px;
+
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN WEDDING CARD */
+
+.wedding-card {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 620px;
+
+    background-color: #ffffff;
+
+    /* YOUR FLORAL IMAGE */
+    background-image: url("https://i.postimg.cc/nVSys5CC/Peach-Blooms-and-Eucalyptus-Corners.png");
+
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    border-radius: 15px;
+
+    position: relative;
+    overflow: hidden;
+
+    box-shadow: 0 12px 25px rgba(120, 80, 80, 0.12);
+}
+
+/* NAVIGATION */
+
+.navigation {
+    position: relative;
+    z-index: 5;
+
+    display: flex;
+    gap: 38px;
+
+    padding: 32px 35px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #7c8490;
+
+    font-size: 13px;
+
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #e99591;
+}
+
+/* WEDDING ANNOUNCEMENT */
+
+.hero {
+    position: absolute;
+
+    width: 100%;
+    top: 38%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    z-index: 3;
+
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 7vw, 70px);
+
+    font-weight: 400;
+    letter-spacing: 2px;
+
+    color: #e99a96;
+}
+
+.hero h1 span {
+    color: #f2b7b0;
+}
+
+/* SUBTITLE */
+
+.announcement {
+    margin-top: 25px;
+
+    font-size: 18px;
+    letter-spacing: 1px;
+
+    color: #9daeb8;
+}
+
+/* RSVP */
+
+.rsvp {
+    position: absolute;
+
+    bottom: 35px;
+    right: 65px;
+
+    z-index: 5;
+
+    color: #7c8490;
+    text-decoration: none;
+
+    font-size: 17px;
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
+}
+
+.rsvp span {
+    font-size: 25px;
+    vertical-align: -2px;
+}
+
+.rsvp:hover {
+    color: #e99591;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .wedding-card {
+        min-height: 600px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 15px;
+
+        padding: 25px 15px;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .hero {
+        top: 43%;
+    }
+
+    .hero h1 {
+        font-size: clamp(30px, 9vw, 48px);
+    }
+
+    .announcement {
+        font-size: 13px;
+        margin-top: 18px;
+    }
+
+    .rsvp {
+        bottom: 25px;
+        right: 25px;
+
+        font-size: 15px;
+    }
+}
