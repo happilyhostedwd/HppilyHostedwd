@@ -26,7 +26,13 @@ body {
     line-height: 1.7;
 }
 
-/* HEADER */
+main {
+    width: 100%;
+}
+
+/* =================================
+   HEADER
+================================= */
 
 .site-header {
     width: 100%;
@@ -77,11 +83,9 @@ body {
     text-underline-offset: 5px;
 }
 
-/* GENERAL */
-
-main {
-    width: 100%;
-}
+/* =================================
+   GENERAL
+================================= */
 
 .eyebrow {
     text-transform: uppercase;
@@ -111,7 +115,9 @@ main {
     margin-top: 12px;
 }
 
-/* INTRO */
+/* =================================
+   INTRO
+================================= */
 
 .intro {
     text-align: center;
@@ -135,7 +141,9 @@ main {
     color: var(--ivory);
 }
 
-/* WEBSITE PRICING */
+/* =================================
+   WEBSITE PRICING
+================================= */
 
 .pricing-section {
     padding: 85px 6%;
@@ -250,55 +258,111 @@ main {
     font-style: italic;
 }
 
-/* QR CODE INCLUDED BANNER */
+/* =================================
+   INCLUDED WITH EVERY PACKAGE
+================================= */
 
-.qr-included {
-    max-width: 950px;
-    margin: 45px auto 0;
-    padding: 30px 35px;
+.included-section {
+    width: 100%;
+    max-width: 1050px;
+    margin: 45px auto 45px;
+    padding: 45px 35px;
     background: #f1e8df;
-    display: flex;
-    align-items: center;
-    gap: 25px;
     border: 1px solid var(--border);
 }
 
-.qr-icon img{
-    width: 120px;
-    height: 120px;
+/* HEADING */
+
+.included-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.included-heading span {
+    flex: 1;
+    height: 1px;
+    background: var(--brown-light);
+}
+
+.included-heading h2 {
+    font-size: 1.35rem;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: var(--brown);
+    text-align: center;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+/* TWO COLUMN LAYOUT */
+
+.included-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+}
+
+/* QR CODE AND RSVP ITEMS */
+
+.included-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+/* DESKTOP IMAGES: 125px × 125px */
+
+.qr-image,
+.rsvp-image {
+    width: 125px;
+    height: 125px;
+    min-width: 125px;
     flex-shrink: 0;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
     background: var(--white);
-    color: var(--white);
+}
+
+.qr-image img,
+.rsvp-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* TEXT */
+
+.included-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.included-content h3 {
+    color: var(--brown);
     font-size: 1.3rem;
-    
-
-}
-
-.qr-text {
-    text-align: left;
-}
-
-.qr-label {
-    color: var(--brown-light);
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-size: 0.72rem;
-}
-
-.qr-text h3 {
-    font-size: 1.4rem;
     font-weight: normal;
-    margin: 5px 0;
+    line-height: 1.5;
+    margin: 0 0 10px;
 }
 
-.qr-text p {
-    font-size: 0.9rem;
+.included-content p {
+    color: var(--brown);
+    font-size: 0.88rem;
+    line-height: 1.75;
+    margin: 0;
 }
 
-/* MAINTENANCE */
+/* =================================
+   MAINTENANCE
+================================= */
 
 .maintenance-section {
     padding: 85px 6%;
@@ -365,7 +429,9 @@ main {
     color: var(--ivory);
 }
 
-/* DETAILS */
+/* =================================
+   DETAILS
+================================= */
 
 .details-section {
     padding: 80px 20px;
@@ -398,7 +464,9 @@ main {
     color: var(--brown-light);
 }
 
-/* CLOSING */
+/* =================================
+   CLOSING
+================================= */
 
 .closing {
     text-align: center;
@@ -433,7 +501,9 @@ main {
     background: var(--sage);
 }
 
-/* FOOTER */
+/* =================================
+   FOOTER
+================================= */
 
 .site-footer {
     background: var(--ivory);
@@ -443,9 +513,12 @@ main {
     color: var(--brown-light);
 }
 
-/* TABLET */
+/* =================================
+   TABLET
+================================= */
 
 @media (max-width: 900px) {
+
     .pricing-grid,
     .maintenance-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -459,11 +532,19 @@ main {
     .main-nav {
         gap: 15px;
     }
+
+    .included-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
 }
 
-/* MOBILE HEADER */
+/* =================================
+   MOBILE HEADER
+================================= */
 
 @media (max-width: 650px) {
+
     .site-header {
         flex-direction: column;
         align-items: center;
@@ -480,9 +561,12 @@ main {
     }
 }
 
-/* MOBILE LAYOUT */
+/* =================================
+   MOBILE LAYOUT
+================================= */
 
 @media (max-width: 600px) {
+
     .pricing-section,
     .maintenance-section {
         padding: 60px 20px;
@@ -510,13 +594,80 @@ main {
         padding: 25px 20px;
     }
 
-    .qr-included {
-        flex-direction: column;
-        text-align: center;
-        padding: 25px 20px;
+    /* INCLUDED SECTION */
+
+    .included-section {
+        padding: 30px 20px;
+        margin: 35px auto 45px;
     }
 
-    .qr-text {
-        text-align: center;
+    .included-heading {
+        gap: 10px;
+        margin-bottom: 35px;
+    }
+
+    .included-heading h2 {
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+    }
+
+    .included-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .included-item {
+        gap: 15px;
+    }
+
+    /* MOBILE IMAGES: 45px × 45px */
+
+    .qr-image,
+    .rsvp-image {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+    }
+
+    .included-content h3 {
+        font-size: 1.05rem;
+        line-height: 1.4;
+    }
+
+    .included-content p {
+        font-size: 0.78rem;
+        line-height: 1.6;
+    }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 380px) {
+
+    .included-section {
+        padding: 25px 15px;
+    }
+
+    .included-heading {
+        gap: 7px;
+    }
+
+    .included-heading h2 {
+        font-size: 0.75rem;
+        letter-spacing: 0.5px;
+    }
+
+    .included-item {
+        gap: 12px;
+    }
+
+    .included-content h3 {
+        font-size: 0.95rem;
+    }
+
+    .included-content p {
+        font-size: 0.73rem;
     }
 }
