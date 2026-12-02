@@ -36,7 +36,7 @@ html {
 }
 
 body {
-    background: var(--white);
+    background: var(--ivory);
     color: var(--text);
     font-family: 'DM Sans', sans-serif;
     line-height: 1.7;
@@ -202,7 +202,8 @@ img {
     padding: 45px 25px;
 
     text-align: center;
-    background: #FFFFF0;
+    background: var(--white);
+   border: 1px solid var(--border);
 
     border-radius: 12px;
 }
@@ -290,15 +291,15 @@ img {
 }
 
 .house-image {
-    background-image: url("images/house-sitting.jpg");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrxvvpX6xKBC4qoamN-zOgj77ECYg8yWiQWLTmHf0lyA&s=10");
 }
 
 .walking-image {
-    background-image: url("images/dog-walking.jpg");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSukDG9LucaXXa0Nh2qlvY81kAiuudobVwo1u4miPixYw&s=10");
 }
 
 .dropin-image {
-    background-image: url("images/drop-in-visit.jpg");
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRloU-Iwg0IKoc2Qo91fedCXzIQ34LSiuAdGbddizF1bQ&s=10");
 }
 
 
