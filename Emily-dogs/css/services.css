@@ -11,6 +11,7 @@
 
     --white: #FAF9F6;
     --ivory: #FFFFF0;
+    
 
     --dark: #303B34;
     --text: #454D47;
@@ -57,7 +58,7 @@ img {
 ===================================== */
 
 .site-header {
-    background: var(--ivory);
+    background: var(--white);
     padding: 18px 6%;
     border-bottom: 1px solid var(--border);
 }
@@ -248,7 +249,7 @@ img {
     display: grid;
     grid-template-columns: 1fr 1fr;
 
-    background: var(--ivory);
+    background: var(--white);
 
     border: 1px solid var(--border);
     border-radius: 10px;
