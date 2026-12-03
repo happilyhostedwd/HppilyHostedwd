@@ -1,0 +1,636 @@
+/* =========================================
+   COLOR PALETTE
+========================================= */
+
+:root {
+    --pink-bg: #f8cecc;
+    --coral: #e99a96;
+    --coral-light: #f2b7b0;
+    --blue-gray: #8d9eaa;
+    --blue-gray-dark: #7c8490;
+    --white: #ffffff;
+    --ivory: #faf8f5;
+    --border: #eee8e2;
+    --brown: #665044;
+}
+
+/* =========================================
+   GENERAL PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background-color: var(--pink-bg);
+
+    display: block;
+
+    padding: 0 20px 45px;
+
+    font-family: Arial, sans-serif;
+    color: var(--blue-gray-dark);
+}
+
+/* =========================================
+   WEDDING NAVIGATION
+========================================= */
+
+.navbar {
+    width: 100%;
+    max-width: 1500px;
+    min-height: 75px;
+
+    margin: 55px auto 0;
+    padding: 18px 35px;
+
+    background-color: var(--white);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    border-radius: 15px 15px 0 0;
+    border-bottom: 1px solid #f4eeee;
+}
+
+/* LOGO */
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 20px;
+
+    color: var(--coral);
+    text-decoration: none;
+
+    white-space: nowrap;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+
+    color: var(--blue-gray-dark);
+    text-decoration: none;
+
+    padding: 8px 0;
+
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--coral);
+}
+
+/* =========================================
+   MAIN CONTENT CARD
+========================================= */
+
+main {
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    background-color: var(--white);
+
+    overflow: hidden;
+}
+
+/* =========================================
+   PAGE INTRODUCTION
+========================================= */
+
+.details-hero {
+    min-height: 390px;
+    max-height: 700px;
+
+    padding: 90px 50px 75px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: var(--white);
+
+    background-image: url("https://i.postimg.cc/nVSys5CC/Peach-Blooms-and-Eucalyptus-Corners.png");
+    background-position: center;
+    background-size: 100% 600px;
+    background-repeat: no-repeat;
+}
+
+.details-eyebrow {
+    margin-bottom: 15px;
+
+    color: var(--blue-gray);
+    font-size: 12px;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.details-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 6vw, 62px);
+
+    font-weight: 400;
+    color: var(--coral);
+
+    margin-bottom: 22px;
+}
+
+.details-intro {
+    max-width: 570px;
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    color: var(--blue-gray-dark);
+}
+
+.details-date {
+    margin-top: 28px;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    color: var(--blue-gray);
+}
+
+/* =========================================
+   DETAILS CONTENT SECTIONS
+========================================= */
+
+.details-section {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 55px;
+
+    padding: 75px 65px;
+
+    background-color: var(--white);
+}
+
+.details-section.reverse {
+    flex-direction: row-reverse;
+    background-color: var(--ivory);
+}
+
+/* =========================================
+   SECTION IMAGES
+========================================= */
+
+.details-image {
+    width: 48%;
+    min-height: 340px;
+
+    flex-shrink: 0;
+
+    background-color: #f4e9e4;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Preserve existing image backgrounds from examples.css */
+
+.style-image,
+.colors-image,
+.dress-image,
+.venue-image,
+.reception-image {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* =========================================
+   SECTION TEXT
+========================================= */
+
+.details-content {
+    width: 52%;
+}
+
+.details-content .details-eyebrow {
+    margin-bottom: 14px;
+}
+
+.details-content h2,
+.gift-section h2 {
+    margin-bottom: 22px;
+
+    font-family: Georgia, serif;
+    font-size: 39px;
+
+    font-weight: 400;
+    color: var(--coral);
+}
+
+.details-content h3 {
+    margin: 0 0 15px;
+
+    font-family: Georgia, serif;
+    font-size: 23px;
+
+    font-weight: 400;
+    color: var(--blue-gray-dark);
+}
+
+.details-content p {
+    margin-bottom: 17px;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    color: var(--blue-gray-dark);
+}
+
+/* =========================================
+   WEDDING COLOR PALETTE
+========================================= */
+
+.color-palette {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin: 28px 0;
+}
+
+.color-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 9px;
+}
+
+.color-swatch {
+    width: 52px;
+    height: 52px;
+
+    display: block;
+
+    border-radius: 50%;
+    border: 3px solid var(--white);
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.color-item p {
+    margin: 0;
+
+    font-size: 11px;
+    color: var(--blue-gray-dark);
+}
+
+/* COLOR SWATCHES */
+
+.color-swatch.sage {
+    background-color: #899477;
+}
+
+.color-swatch.soft-green {
+    background-color: #b7c1a7;
+}
+
+.color-swatch.ivory {
+    background-color: #f8f6f0;
+    border: 1px solid #e5dfd5;
+}
+
+.color-swatch.champagne {
+    background-color: #d9c2a5;
+}
+
+.color-swatch.brown {
+    background-color: #665044;
+}
+
+.small-note {
+    margin-top: 15px;
+
+    font-size: 12px !important;
+    font-style: italic;
+    color: var(--blue-gray) !important;
+}
+
+/* =========================================
+   GIFTS AND REGISTRY
+========================================= */
+
+.gift-section {
+    padding: 90px 50px;
+
+    background-color: #fbf2ef;
+
+    text-align: center;
+}
+
+.gift-section .details-eyebrow {
+    margin-bottom: 15px;
+}
+
+.gift-section h2 {
+    margin-bottom: 20px;
+}
+
+.gift-section > p:not(.details-eyebrow) {
+    max-width: 620px;
+
+    margin: 0 auto 30px;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    color: var(--blue-gray-dark);
+}
+
+/* REGISTRY BUTTON */
+
+.registry-button {
+    display: inline-block;
+
+    padding: 14px 32px;
+
+    background-color: var(--coral);
+    color: var(--white);
+
+    border: 1px solid var(--coral);
+    border-radius: 4px;
+
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.registry-button:hover {
+    background-color: transparent;
+    color: var(--coral);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.details-footer {
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    padding: 35px 20px;
+
+    background-color: var(--white);
+
+    text-align: center;
+
+    border-top: 1px solid var(--border);
+    border-radius: 0 0 15px 15px;
+}
+
+.details-footer p:first-child {
+    margin-bottom: 12px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    letter-spacing: 2px;
+    color: var(--coral);
+}
+
+.details-footer p:last-child {
+    font-size: 13px;
+    color: var(--blue-gray);
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 20px 25px;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .details-section {
+        gap: 35px;
+        padding: 60px 40px;
+    }
+
+    .details-image {
+        min-height: 290px;
+    }
+
+    .details-content h2,
+    .gift-section h2 {
+        font-size: 34px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 0 12px 25px;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+        min-height: auto;
+
+        margin-top: 20px;
+        padding: 20px 15px;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    /* MAIN CONTENT */
+
+    main {
+        border-radius: 0;
+    }
+
+    /* PAGE INTRODUCTION */
+
+    .details-hero {
+        min-height: 330px;
+
+        padding: 75px 22px 65px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .details-hero h1 {
+        font-size: 39px;
+    }
+
+    .details-intro {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .details-date {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    /* CONTENT SECTIONS */
+
+    .details-section,
+    .details-section.reverse {
+        flex-direction: column;
+        gap: 30px;
+
+        padding: 50px 22px;
+    }
+
+    .details-image {
+        width: 100%;
+        min-height: 260px;
+    }
+
+    .details-content {
+        width: 100%;
+    }
+
+    .details-content h2,
+    .gift-section h2 {
+        font-size: 33px;
+    }
+
+    .details-content h3 {
+        font-size: 21px;
+    }
+
+    .details-content p {
+        font-size: 14px;
+    }
+
+    /* COLOR PALETTE */
+
+    .color-palette {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .color-swatch {
+        width: 45px;
+        height: 45px;
+    }
+
+    /* GIFTS */
+
+    .gift-section {
+        padding: 65px 22px;
+    }
+
+    /* FOOTER */
+
+    .details-footer {
+        padding: 30px 15px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .nav-links {
+        gap: 10px 13px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .details-hero h1 {
+        font-size: 33px;
+    }
+
+    .details-section,
+    .details-section.reverse {
+        padding: 40px 17px;
+    }
+
+    .details-image {
+        min-height: 220px;
+    }
+
+    .color-palette {
+        gap: 12px;
+    }
+
+    .color-swatch {
+        width: 40px;
+        height: 40px;
+    }
+
+}

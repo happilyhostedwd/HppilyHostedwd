@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap');
 
 /* =================================
@@ -40,8 +39,119 @@ a {
    Dark Sage: #65745D
    Ivory: #F8F6F0
 ================================= */
+.top-site-header {
+    width: 100%;
+    min-height: 60px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 8px clamp(20px, 8vw, 140px);
+}
+/* TOP WEBSITE HEADER */
+
+.top-site-header {
+    width: 100%;
+    min-height: 60px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 8px clamp(20px, 8vw, 140px);
+    box-sizing: border-box;
+}
+
+/* BRAND NAME */
+
+.top-site-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: var(--brown);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.top-site-brand .brand-heart {
+    color: var(--blush);
+    font-size: 29px;
+    line-height: 1;
+}
+
+/* NAVIGATION */
+
+.top-site-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.top-site-nav a {
+    color: var(--brown);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.top-site-nav a:hover {
+    color: var(--blush);
+}
 
 
+.site-header {
+    width: 100%;
+    min-height: 60px;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 8px clamp(20px, 8vw, 140px);
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: var(--brown);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--blush);
+    font-size: 29px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.main-nav a {
+    color: var(--brown);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 0;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    border-bottom: 1px solid var(--blush);
+}
 /* =================================
    HEADER / NAVIGATION
 ================================= */
@@ -215,8 +325,6 @@ a {
     background-color: #65745D;
     transform: translateY(-3px);
 }
-
-
 /* =================================
    HOMEPAGE FEATURE CARDS
 ================================= */
@@ -476,7 +584,6 @@ button {
 button:hover {
     background-color: #65745D;
 }
-
 /* ===========================
 == Wedding itinerary section == 
   ============================*/
@@ -824,8 +931,6 @@ footer p {
   letter-spacing: 1.5px;
   margin: 7px 0;
 }
-
-
 /* =================================
    TABLET RESPONSIVENESS
 ================================= */
@@ -861,6 +966,25 @@ footer p {
     .itinerary-card {
         max-width: 750px;
     }
+     .top-site-header {
+        padding: 8px 12px;
+    }
+
+    .top-site-brand {
+        font-size: 18px;
+    }
+
+    .top-site-brand .brand-heart {
+        font-size: 20px;
+    }
+
+    .top-site-nav {
+        gap: 10px;
+    }
+
+    .top-site-nav a {
+        font-size: 11px;
+    }
 }
 
 
@@ -869,6 +993,29 @@ footer p {
 ================================= */
 
 @media (max-width: 600px) {
+
+    .top-site-header {
+        min-height: 55px;
+        padding: 8px 5%;
+        gap: 12px;
+    }
+
+    .top-site-brand {
+        font-size: 21px;
+        gap: 5px;
+    }
+
+    .top-site-brand .brand-heart {
+        font-size: 23px;
+    }
+
+    .top-site-nav {
+        gap: 16px;
+    }
+
+    .top-site-nav a {
+        font-size: 12px;
+    }
 
     .navbar {
         min-height: 85px;
@@ -1006,47 +1153,4 @@ footer p {
         padding: 28px 15px;
         font-size: 21px;
     }
-}
-
-/* Responsive layout */
-
-@media (max-width: 768px) {
-
-  .details-hero {
-    padding: 70px 20px 60px;
-  }
-
-  .details-hero h1 {
-    font-size: 43px;
-  }
-
-  .details-section,
-  .details-section.reverse {
-    flex-direction: column;
-    gap: 30px;
-    padding: 55px 22px;
-  }
-
-  .details-image {
-    width: 100%;
-    min-height: 280px;
-  }
-
-  .details-content {
-    width: 100%;
-  }
-
-  .details-content h2,
-  .gift-section h2 {
-    font-size: 35px;
-  }
-
-  .color-palette {
-    gap: 12px;
-  }
-
-  .gift-section {
-    padding: 65px 22px;
-  }
-
 }
