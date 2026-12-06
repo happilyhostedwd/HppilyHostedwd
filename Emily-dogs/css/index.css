@@ -430,96 +430,385 @@ footer p {
   color: #d7dfd3;
 }
 
+
 /* =========================
-   MOBILE
+   TABLET RESPONSIVE
 ========================= */
 
 @media (max-width: 850px) {
 
-  .navbar {
-    padding: 18px 5%;
-  }
+    /* HEADER */
 
-  .navbar nav {
-    gap: 15px;
-  }
+    .site-header {
+        padding: 18px 5%;
+    }
 
-  .navbar nav a {
-    font-size: 12px;
-  }
+    .header-container {
+        gap: 18px;
+    }
 
-  .nav-button {
-    padding: 10px 16px;
-    font-size: 12px;
-  }
+    .logo {
+        font-size: 24px;
+    }
 
-  .hero {
-    padding: 50px 6%;
-    flex-direction: column;
-    text-align: center;
-  }
+    .main-nav {
+        gap: 15px;
+    }
 
-  .hero-content {
-    width: 100%;
-  }
+    .main-nav a {
+        font-size: 12px;
+    }
 
-  .hero-image {
-    width: 100%;
-    margin-top: 45px;
-  }
+    .main-nav .nav-button {
+        padding: 9px 14px;
+    }
 
-  .hero-image img {
-    height: 320px;
-  }
 
-  .floating-paw {
-    font-size: 35px;
-  }
+    /* HERO */
 
-  .services {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
+    .hero {
+        padding: 50px 6%;
+        gap: 25px;
+    }
 
-  .about h2 {
-    font-size: 32px;
-  }
+    .hero-content {
+        width: 48%;
+    }
 
-  .contact h2 {
-    font-size: 30px;
-  }
+    .hero h1 {
+        font-size: clamp(38px, 5vw, 55px);
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .hero-image {
+        width: 52%;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    .image-blob {
+        width: 330px;
+        height: 330px;
+    }
+
+    .floating-paw {
+        font-size: 35px;
+    }
+
+
+    /* SERVICES */
+
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 40px 5%;
+    }
+
+    .service {
+        padding: 20px 12px;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        padding: 65px 7%;
+    }
+
+    .about h2 {
+        font-size: 34px;
+    }
+
+
+    /* REVIEWS */
+
+    .reviews {
+        padding: 65px 20px;
+    }
+
+
+    /* CONTACT */
+
+    .contact {
+        padding: 65px 20px;
+    }
+
+    .contact h2 {
+        font-size: 32px;
+    }
 }
 
-@media (max-width: 500px) {
 
-  .navbar {
-    flex-wrap: wrap;
-    gap: 15px;
-  }
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
 
-  .navbar nav {
-    order: 3;
-    width: 100%;
-    justify-content: center;
-  }
+@media (max-width: 600px) {
 
-  .logo {
-    font-size: 30px;
-  }
+    /* HEADER */
 
-  .hero h1 {
-    font-size: 48px;
-  }
+    .site-header {
+        padding: 18px 5%;
+    }
 
-  .hero-content p {
-    font-size: 18px;
-  }
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
 
-  .hero-image img {
-    height: 250px;
-  }
+    .logo {
+        font-size: 25px;
+        text-align: center;
+    }
 
-  .about {
-    padding: 50px 7%;
-  }
+    .main-nav {
+        width: 100%;
+        margin-left: 0;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 12px 18px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .main-nav .nav-button {
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: auto;
+
+        padding: 55px 22px 45px;
+
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 9vw, 46px);
+        line-height: 1.1;
+        letter-spacing: -1px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+        max-width: 340px;
+        margin: 0 auto 25px;
+    }
+
+    .button {
+        padding: 13px 21px;
+        font-size: 13px;
+    }
+
+    .hero-note {
+        font-size: 12px;
+        margin-top: 22px;
+    }
+
+
+    /* HERO IMAGE */
+
+    .hero-image {
+        width: 100%;
+        margin-top: 35px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 420px;
+        height: 250px;
+        border-radius: 45% 45% 25px 25px;
+    }
+
+    .image-blob {
+        width: 280px;
+        height: 280px;
+        right: 5%;
+        top: 0;
+    }
+
+    .floating-paw {
+        font-size: 28px;
+    }
+
+    .paw-one {
+        left: 2%;
+        bottom: 0;
+    }
+
+    .paw-two {
+        right: 2%;
+        top: 5%;
+    }
+
+    .decor-top {
+        width: 90px;
+        height: 90px;
+        top: -45px;
+        left: -45px;
+    }
+
+    .decor-bottom {
+        width: 120px;
+        height: 120px;
+        bottom: -80px;
+        right: -30px;
+    }
+
+
+    /* SERVICES */
+
+    .services {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 35px 20px;
+    }
+
+    .service {
+        padding: 20px 12px;
+    }
+
+    .service-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 27px;
+    }
+
+    .service h3 {
+        font-size: 18px;
+    }
+
+    .service p {
+        font-size: 13px;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        margin: 20px 4%;
+        padding: 45px 22px;
+        border-radius: 22px;
+    }
+
+    .about h2 {
+        font-size: 29px;
+    }
+
+    .about p {
+        font-size: 14px;
+    }
+
+
+    /* REVIEWS */
+
+    .reviews {
+        padding: 55px 20px;
+    }
+
+    .reviews h2 {
+        font-size: 28px;
+    }
+
+    .review {
+        font-size: 16px;
+    }
+
+
+    /* CONTACT */
+
+    .contact {
+        padding: 55px 20px;
+        border-radius: 25px 25px 0 0;
+    }
+
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    .contact p {
+        font-size: 14px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .main-nav {
+        gap: 10px 13px;
+    }
+
+    .main-nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 45px 17px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 220px;
+    }
+
+    .image-blob {
+        width: 230px;
+        height: 230px;
+    }
+
+    .about h2 {
+        font-size: 26px;
+    }
+
+    .contact h2 {
+        font-size: 25px;
+    }
+
 }
