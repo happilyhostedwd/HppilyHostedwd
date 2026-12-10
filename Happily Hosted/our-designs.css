@@ -148,7 +148,7 @@ body::-webkit-scrollbar-thumb:hover {
     padding: 70px 25px;
 
     background-image: url(
-        "https://i.postimg.cc/Y0VY46DF/White-Lily-Floral-Bokeh-Banner.png"
+        "images/White\ Lily\ Floral\ Bokeh\ Banner.png"
     );
 
     background-size: cover;
@@ -366,7 +366,7 @@ body::-webkit-scrollbar-thumb:hover {
 /* TEMPLATE ONE - EVERMORE */
 .preview-one {
     background-color: #f1eee7;
-    background-image: url("https://i.postimg.cc/WbDxddXv/Golden-Hour-Mountain-Meadow-Kiss.png");
+    background-image: url("images/Golden-Hour\ Mountain\ Meadow\ Kiss.png");
 
     background-size: contain;
     background-position: center;
@@ -379,7 +379,7 @@ body::-webkit-scrollbar-thumb:hover {
     background-color: #f8d9d5;
 
     background-image: url(
-        "https://i.postimg.cc/nVSys5CC/Peach-Blooms-and-Eucalyptus-Corners.png"
+        "images/Peach\ Blooms\ and\ Eucalyptus\ Corners.png"
     );
 
     background-size: 100% 100%;
