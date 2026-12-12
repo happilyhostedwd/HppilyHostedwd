@@ -37,35 +37,14 @@ html {
 body {
     width: 100%;
     min-height: 100vh;
-    background-color: #B5E2B4;
+    background-color: var(white);
     color: var(--brown);
     font-family: Georgia, serif;
     line-height: 1.6;
     overflow-x: hidden;
 }
 
-/* SCROLLBAR */
 
-body {
-    scrollbar-color: #8bcf94 #B5E2B4;
-}
-
-body::-webkit-scrollbar {
-    width: 12px;
-}
-
-body::-webkit-scrollbar-track {
-    background: #B5E2B4;
-}
-
-body::-webkit-scrollbar-thumb {
-    background: #8bcf94;
-    border-radius: 10px;
-}
-
-body::-webkit-scrollbar-thumb:hover {
-    background: #79bd83;
-}
 
 /* =========================================
    NAVIGATION
@@ -127,12 +106,7 @@ body::-webkit-scrollbar-thumb:hover {
 
     padding: 0 clamp(22px, 2.3vw, 40px);
 
-    background: linear-gradient(
-        135deg,
-        #A5DDAA 0%,
-        #B5E2B4 48%,
-        #DFF0DD 100%
-    );
+    background: var(--white)
 }
 
 /* =========================================
@@ -550,16 +524,19 @@ body::-webkit-scrollbar-thumb:hover {
 
 .closing p {
     font-size: 28px;
-    color: var(--brown);
+    color: var(--brown-light);
     margin-bottom: 15px;
+    margin-top: 7px;
 }
 
 .closing a {
-    color: var(--brown-light);
+    color:var(--white);
     text-decoration: none;
+    background-color: var(--brown-light);
+    padding: 15px 20px;
 
     font-family: Arial, sans-serif;
-    font-size: 11px;
+    font-size: 13px;
     letter-spacing: 2px;
 }
 

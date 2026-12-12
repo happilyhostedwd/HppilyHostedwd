@@ -20,6 +20,21 @@ body {
 
 /* Navigation */
 
+.header-content {
+    text-align: left;
+}
+
+.header-content h1 {
+    font-size: 1.8rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.header-content p {
+    font-size: 0.8rem;
+    color: var(--brown-light);
+}
+
 .header {
     min-height: 82px;
     padding: 15px 8%;

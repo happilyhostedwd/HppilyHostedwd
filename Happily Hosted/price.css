@@ -7,7 +7,12 @@
     --white: #ffffff;
     --blush: #c9a58a;
     --border: #eee8e2;
+    --beige: #F5EFE8;
 }
+
+/* =================================
+   GENERAL STYLING
+================================= */
 
 * {
     margin: 0;
@@ -21,7 +26,7 @@ html {
 
 body {
     font-family: Georgia, 'Times New Roman', serif;
-    background: var(--sage);
+    background: var(--white);
     color: var(--brown);
     line-height: 1.7;
 }
@@ -57,8 +62,8 @@ main {
 .header-content p {
     font-size: 0.8rem;
     color: var(--brown-light);
-    margin-top: 0;
 }
+
 
 .main-nav {
     display: flex;
@@ -66,7 +71,6 @@ main {
     justify-content: flex-end;
     flex-wrap: wrap;
     gap: 25px;
-    margin-top: 0;
 }
 
 .main-nav a {
@@ -84,42 +88,46 @@ main {
 }
 
 /* =================================
-   GENERAL
+   GENERAL SECTION STYLING
 ================================= */
+.section-heading {
+    background-color: var(--beige);
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+    padding: 35px 30px;
+    border-radius: 8px;
+}
 
-.eyebrow {
+.section-heading .eyebrow {
+    margin-bottom: 12px;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    letter-spacing: 3px;
-    font-size: 0.75rem;
+    font-size: 0.85rem;
     color: var(--brown-light);
+}
+
+.section-heading h2 {
+    font-size: 2rem;
+    font-weight: normal;
+    color: var(--brown);
     margin-bottom: 12px;
 }
 
-.section-heading {
-    text-align: center;
-    max-width: 700px;
-    margin: 0 auto 45px;
-    padding: 0 20px;
-}
-
-.section-heading h2,
-.intro h2,
-.details-content h2,
-.closing h2 {
-    font-size: clamp(2rem, 4vw, 2.8rem);
-    font-weight: normal;
-    line-height: 1.2;
-}
-
 .section-heading > p:last-child {
-    margin-top: 12px;
+    font-size: 0.98rem;
+    line-height: 1.7;
+    color: var(--brown-light);
+    max-width: 550px;
+    margin: 0 auto;
 }
 
 /* =================================
-   INTRO
+   INTRO / CUSTOM WEBSITE
 ================================= */
 
 .intro {
+    margin-bottom: 40px;
     text-align: center;
     padding: 85px 20px;
     background: var(--brown-light);
@@ -142,22 +150,24 @@ main {
 }
 
 /* =================================
-   WEBSITE PRICING
+   WEBSITE PACKAGE SECTION
 ================================= */
-
-.pricing-section {
-    padding: 85px 6%;
-    background: var(--ivory);
-}
 
 .pricing-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
+    width: 100%;
     max-width: 1250px;
-    margin: auto;
+    margin: 0 auto;
     align-items: stretch;
 }
+
+.pricing-grid .price-card {
+    width: 100%;
+    min-width: 0;
+}
+
 
 .price-card {
     background: var(--white);
@@ -259,19 +269,172 @@ main {
 }
 
 /* =================================
-   INCLUDED WITH EVERY PACKAGE
+   WEDDING PACKAGE SECTION
+================================= */
+
+.wedding-pricing-section {
+    padding: 85px 6%;
+    background: var(--white);
+}
+
+/* Use this grid if your wedding cards
+   are in a separate section */
+
+.wedding-pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: stretch;
+}
+
+/* =================================
+   PACKAGE CARDS
+================================= */
+
+.price-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(81, 60, 48, 0.10);
+}
+
+.price-card.featured {
+    border: 2px solid var(--brown-light);
+}
+
+/* CUSTOM WEBSITE PACKAGE SIZE */
+
+.wedding-pricing-grid {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.wedding-custom-card {
+    width: 100%;
+    max-width: 750px;
+}
+
+/* CARD HEADER */
+
+.card-top {
+    text-align: center;
+    padding: 45px 30px 35px;
+    background: #f5eee8;
+}
+
+.package-label {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+    color: var(--brown-light);
+}
+
+.card-top h3 {
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.price {
+    font-size: 3.4rem;
+    line-height: 1.2;
+    color: var(--brown);
+}
+
+.price-note {
+    font-size: 0.9rem;
+    color: var(--brown-light);
+}
+
+.popular-label {
+    background: var(--brown-light);
+    color: var(--white);
+    text-align: center;
+    padding: 7px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* CARD DETAILS */
+
+.card-details {
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-details > p:first-child {
+    min-height: auto;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.card-details h4 {
+    color: var(--brown);
+    font-size: 1.05rem;
+    font-weight: normal;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+.card-details ul {
+    list-style: none;
+    margin: 15px 0;
+}
+
+.card-details li {
+    padding: 11px 0 11px 28px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.96rem;
+    line-height: 1.6;
+}
+
+.card-details li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--brown-light);
+}
+
+.hosting-note {
+    margin-top: 25px;
+    padding-top: 20px;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    color: var(--brown-light);
+    font-style: italic;
+}
+
+/* =================================
+   INCLUDED WITH WEDDING WEBSITES
 ================================= */
 
 .included-section {
     width: 100%;
     max-width: 1050px;
-    margin: 45px auto 45px;
+    margin: 45px auto;
     padding: 45px 35px;
-    background: #f1e8df;
+    background: var(--sage);
     border: 1px solid var(--border);
 }
-
-/* HEADING */
 
 .included-heading {
     display: flex;
@@ -297,15 +460,11 @@ main {
     white-space: nowrap;
 }
 
-/* TWO COLUMN LAYOUT */
-
 .included-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 35px;
 }
-
-/* QR CODE AND RSVP ITEMS */
 
 .included-item {
     display: flex;
@@ -313,8 +472,6 @@ main {
     gap: 20px;
     min-width: 0;
 }
-
-/* DESKTOP IMAGES: 125px × 125px */
 
 .qr-image,
 .rsvp-image {
@@ -326,7 +483,7 @@ main {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--white);
+    background: var(--sage);
 }
 
 .qr-image img,
@@ -337,8 +494,6 @@ main {
     object-fit: contain;
     object-position: center;
 }
-
-/* TEXT */
 
 .included-content {
     flex: 1;
@@ -361,12 +516,12 @@ main {
 }
 
 /* =================================
-   MAINTENANCE
+   MAINTENANCE SECTION
 ================================= */
 
 .maintenance-section {
     padding: 85px 6%;
-    background: var(--sage);
+    background: var(--ivory);
 }
 
 .maintenance-section .section-heading {
@@ -382,7 +537,8 @@ main {
 }
 
 .maintenance-card {
-    background: var(--ivory);
+    background: var(--white);
+    color: var(--brown-light);
     padding: 35px 30px;
     text-align: center;
     border: 1px solid rgba(81, 60, 48, 0.12);
@@ -406,8 +562,23 @@ main {
 }
 
 .maintenance-card ul {
+    list-style: none;
+    margin: 20px 0;
     text-align: left;
-    margin-top: 20px;
+}
+
+.maintenance-card li {
+    padding: 9px 0 9px 25px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.92rem;
+}
+
+.maintenance-card li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--brown-light);
 }
 
 .custom-maintenance {
@@ -430,7 +601,7 @@ main {
 }
 
 /* =================================
-   DETAILS
+   IMPORTANT DETAILS
 ================================= */
 
 .details-section {
@@ -465,7 +636,7 @@ main {
 }
 
 /* =================================
-   CLOSING
+   CLOSING SECTION
 ================================= */
 
 .closing {
@@ -514,17 +685,17 @@ main {
 }
 
 /* =================================
-   TABLET
+   TABLET RESPONSIVE
 ================================= */
 
 @media (max-width: 900px) {
 
     .pricing-grid,
+    .wedding-pricing-grid,
     .maintenance-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .price-card:last-child,
     .maintenance-card:last-child {
         grid-column: 1 / -1;
     }
@@ -562,22 +733,23 @@ main {
 }
 
 /* =================================
-   MOBILE LAYOUT
+   MOBILE RESPONSIVE
 ================================= */
 
 @media (max-width: 600px) {
 
     .pricing-section,
+    .wedding-pricing-section,
     .maintenance-section {
         padding: 60px 20px;
     }
 
     .pricing-grid,
+    .wedding-pricing-grid,
     .maintenance-grid {
         grid-template-columns: 1fr;
     }
 
-    .price-card:last-child,
     .maintenance-card:last-child {
         grid-column: auto;
     }
@@ -593,8 +765,6 @@ main {
     .custom-maintenance {
         padding: 25px 20px;
     }
-
-    /* INCLUDED SECTION */
 
     .included-section {
         padding: 30px 20px;
@@ -619,8 +789,6 @@ main {
     .included-item {
         gap: 15px;
     }
-
-    /* MOBILE IMAGES: 45px × 45px */
 
     .qr-image,
     .rsvp-image {
@@ -669,5 +837,13 @@ main {
 
     .included-content p {
         font-size: 0.73rem;
+    }
+
+    .card-details {
+        padding: 22px;
+    }
+
+    .price {
+        font-size: 2.6rem;
     }
 }
