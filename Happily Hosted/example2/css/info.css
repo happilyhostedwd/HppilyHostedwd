@@ -122,10 +122,8 @@ main {
 ========================================= */
 
 .details-hero {
-    min-height: 390px;
-    max-height: 700px;
-
-    padding: 90px 50px 75px;
+    min-height: 620px;
+    padding: 60px 50px 75px;
 
     display: flex;
     flex-direction: column;
@@ -135,10 +133,9 @@ main {
     text-align: center;
 
     background-color: var(--white);
-
-    background-image: url("https://i.postimg.cc/nVSys5CC/Peach-Blooms-and-Eucalyptus-Corners.png");
+    background-image: url("Peach\ Blooms\ and\ Eucalyptus\ Corners.png");
     background-position: center;
-    background-size: 100% 600px;
+    background-size: 100% 100%;
     background-repeat: no-repeat;
 }
 

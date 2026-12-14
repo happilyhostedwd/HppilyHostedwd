@@ -1,0 +1,392 @@
+
+/* =========================================
+   COLOR PALETTE
+========================================= */
+
+:root {
+    --pink-bg: #f8cecc;
+    --coral: #e99a96;
+    --coral-light: #f2b7b0;
+    --blue-gray: #8d9eaa;
+    --blue-gray-dark: #7c8490;
+    --white: #ffffff;
+    --ivory: #faf8f5;
+    --border: #eee8e2;
+}
+
+/* =========================================
+   GENERAL PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background-color: var(--pink-bg);
+
+    padding: 0 20px 45px;
+
+    font-family: Arial, sans-serif;
+    color: var(--blue-gray-dark);
+    line-height: 1.6;
+}
+
+/* =========================================
+   WEDDING NAVIGATION
+========================================= */
+
+.navbar {
+    width: 100%;
+    max-width: 1500px;
+    min-height: 75px;
+
+    margin: 55px auto 0;
+    padding: 18px 35px;
+
+    background-color: var(--white);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    border-radius: 15px 15px 0 0;
+    border-bottom: 1px solid #f4eeee;
+}
+
+/* LOGO */
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 20px;
+
+    color: var(--coral);
+    text-decoration: none;
+
+    white-space: nowrap;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+
+    color: var(--blue-gray-dark);
+    text-decoration: none;
+
+    padding: 8px 0;
+
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--coral);
+}
+
+/* =========================================
+   WEDDING ITINERARY
+========================================= */
+
+.itinerary-section {
+    width: 100%;
+    max-width: 1500px;
+
+    min-height: 1100px;
+
+    margin: 0 auto;
+    padding: 75px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--white);
+
+    background-image:
+        url("Peach\ Blooms\ and\ Eucalyptus\ Corners\ -\ Copy.png");
+
+    background-position: center;
+    background-size: 100% 1100px;
+    background-repeat: no-repeat;
+}
+
+/* ITINERARY CARD */
+
+.itinerary-card {
+    width: 100%;
+    max-width: 650px;
+
+    padding: 65px 55px;
+
+    background-color: rgba(255, 255, 255, 0.94);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px rgba(124, 132, 144, 0.08);
+}
+
+/* ITINERARY CONTENT */
+
+.itinerary-content {
+    width: 100%;
+    max-width: 500px;
+
+    margin: 0 auto;
+}
+
+/* SUBTITLE */
+
+.itinerary-subtitle {
+    margin-bottom: 15px;
+
+    color: var(--blue-gray);
+
+    font-size: 12px;
+    font-weight: 500;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* MAIN HEADING */
+
+.itinerary-content h1 {
+    margin-bottom: 35px;
+
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 5vw, 52px);
+
+    font-weight: 400;
+    color: var(--coral);
+
+    line-height: 1.2;
+}
+
+/* INDIVIDUAL EVENTS */
+
+.itinerary-event {
+    padding: 20px 10px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.itinerary-event:last-child {
+    border-bottom: none;
+}
+
+/* EVENT TIMES */
+
+.itinerary-event h2 {
+    margin-bottom: 5px;
+
+    font-family: Georgia, serif;
+    font-size: 27px;
+
+    font-weight: 400;
+    color: var(--blue-gray);
+}
+
+/* EVENT DESCRIPTIONS */
+
+.itinerary-event p {
+    font-size: 14px;
+
+    color: var(--blue-gray-dark);
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    padding: 35px 20px;
+
+    background-color: var(--white);
+
+    text-align: center;
+
+    border-top: 1px solid var(--border);
+    border-radius: 0 0 15px 15px;
+}
+
+footer p {
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    letter-spacing: 2px;
+    color: var(--coral);
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 25px;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .itinerary-section {
+        padding: 60px 25px;
+    }
+
+    .itinerary-card {
+        max-width: 600px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 0 12px 25px;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+        min-height: auto;
+
+        margin-top: 20px;
+        padding: 20px 15px;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    /* ITINERARY SECTION */
+
+    .itinerary-section {
+        min-height: auto;
+
+        padding: 55px 15px;
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .itinerary-card {
+        padding: 45px 22px;
+
+        border-radius: 12px;
+    }
+
+    .itinerary-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .itinerary-content h1 {
+        font-size: 36px;
+        margin-bottom: 25px;
+    }
+
+    .itinerary-event {
+        padding: 17px 5px;
+    }
+
+    .itinerary-event h2 {
+        font-size: 24px;
+    }
+
+    .itinerary-event p {
+        font-size: 12px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 30px 15px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .nav-links {
+        gap: 10px 13px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .itinerary-card {
+        padding: 35px 16px;
+    }
+
+    .itinerary-content h1 {
+        font-size: 31px;
+    }
+
+    .itinerary-event h2 {
+        font-size: 21px;
+    }
+
+    .itinerary-event p {
+        font-size: 11px;
+    }
+
+}
