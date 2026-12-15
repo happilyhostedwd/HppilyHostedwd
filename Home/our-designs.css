@@ -1,7 +1,6 @@
 
 /* =========================================
    HAPPILY HOSTED - OUR DESIGNS
-   Full Width Wedding Portfolio
 ========================================= */
 
 :root {
@@ -19,6 +18,7 @@
     --border: #eee8e2;
 }
 
+
 /* =========================================
    GENERAL
 ========================================= */
@@ -31,19 +31,18 @@
 
 html {
     scroll-behavior: smooth;
-    background-color: #B5E2B4;
+    background-color: var(--white);
 }
 
 body {
     width: 100%;
     min-height: 100vh;
-    background-color: var(white);
+    background-color: var(--white);
     color: var(--brown);
     font-family: Georgia, serif;
     line-height: 1.6;
     overflow-x: hidden;
 }
-
 
 
 /* =========================================
@@ -61,6 +60,19 @@ body {
     justify-content: space-between;
 
     padding: 8px clamp(20px, 8vw, 140px);
+}
+
+.header-content h1 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+    color: var(--brown);
+}
+
+.header-content p {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: var(--brown-light);
 }
 
 .logo {
@@ -95,6 +107,7 @@ body {
     border-bottom: 1px solid var(--blush);
 }
 
+
 /* =========================================
    MAIN COLLECTION BACKGROUND
 ========================================= */
@@ -103,11 +116,10 @@ body {
     width: 100%;
     max-width: none;
     margin: 0;
-
     padding: 0 clamp(22px, 2.3vw, 40px);
-
-    background: var(--white)
+    background: var(--white);
 }
+
 
 /* =========================================
    INTRODUCTION - FLORAL BACKGROUND
@@ -122,7 +134,7 @@ body {
     padding: 70px 25px;
 
     background-image: url(
-        "images/White\ Lily\ Floral\ Bokeh\ Banner.png"
+        "images/White Lily Floral Bokeh Banner.png"
     );
 
     background-size: cover;
@@ -154,6 +166,7 @@ body {
     margin: 15px auto 0;
     max-width: 750px;
 }
+
 
 /* =========================================
    BUSINESS WEBSITE CARD
@@ -187,6 +200,7 @@ body {
     margin-top: 7px;
 }
 
+
 /* =========================================
    OUTLINE BUTTON
 ========================================= */
@@ -212,6 +226,7 @@ body {
     color: var(--white);
 }
 
+
 /* =========================================
    TEMPLATE SECTION - IVORY BACKGROUND
 ========================================= */
@@ -226,6 +241,7 @@ body {
 
     background: var(--ivory);
 }
+
 
 /* =========================================
    TEMPLATE SECTION HEADING
@@ -266,6 +282,7 @@ body {
     white-space: nowrap;
 }
 
+
 /* =========================================
    TEMPLATE GRID
 ========================================= */
@@ -279,6 +296,7 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
 }
+
 
 /* =========================================
    TEMPLATE CARDS
@@ -302,6 +320,7 @@ body {
     box-shadow: 0 15px 35px rgba(81, 60, 48, 0.12);
 }
 
+
 /* =========================================
    TEMPLATE PREVIEWS
 ========================================= */
@@ -324,8 +343,6 @@ body {
     color: inherit;
 }
 
-/* REMOVE ALL PREVIEW UNDERLINES */
-
 .preview:link,
 .preview:visited,
 .preview:hover,
@@ -335,31 +352,40 @@ body {
     text-decoration: none !important;
 }
 
-/* TEMPLATE ONE */
 
-/* TEMPLATE ONE - EVERMORE */
+/* =========================================
+   TEMPLATE ONE - EVERMORE
+========================================= */
+
 .preview-one {
     background-color: #f1eee7;
-    background-image: url("images/Golden-Hour\ Mountain\ Meadow\ Kiss.png");
+
+    background-image: url(
+        "images/Golden-Hour Mountain Meadow Kiss.png"
+    );
 
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
 }
 
-/* TEMPLATE TWO */
+
+/* =========================================
+   TEMPLATE TWO - BLOOM
+========================================= */
 
 .preview-two {
     background-color: #f8d9d5;
 
     background-image: url(
-        "images/Peach\ Blooms\ and\ Eucalyptus\ Corners.png"
+        "images/Peach Blooms and Eucalyptus Corners.png"
     );
 
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
 }
+
 
 /* =========================================
    PREVIEW TEXT
@@ -392,7 +418,7 @@ body {
     color: #FFF8F0;
 }
 
-.preview-one .preview-content span{
+.preview-one .preview-content span {
     color: #FFF8F0;
 }
 
@@ -411,6 +437,7 @@ body {
     margin-top: 15px;
 }
 
+
 /* =========================================
    PREVIEW LABELS
 ========================================= */
@@ -419,6 +446,7 @@ body {
     position: absolute;
     top: 18px;
     left: 18px;
+    z-index: 3;
 
     background: rgba(255, 255, 255, 0.94);
     padding: 8px 12px;
@@ -433,6 +461,7 @@ body {
 .preview-bottom {
     position: absolute;
     bottom: 15px;
+    z-index: 2;
 
     font-family: Arial, sans-serif;
     font-size: 9px;
@@ -440,6 +469,7 @@ body {
 
     color: var(--brown-light);
 }
+
 
 /* =========================================
    TEMPLATE DETAILS
@@ -470,6 +500,7 @@ body {
     margin: 13px 0 23px;
 }
 
+
 /* =========================================
    TEMPLATE STATUS
 ========================================= */
@@ -484,6 +515,7 @@ body {
     font-size: 9px;
     white-space: nowrap;
 }
+
 
 /* =========================================
    TEMPLATE BUTTONS
@@ -510,6 +542,60 @@ body {
     color: var(--brown);
 }
 
+
+/* =========================================
+   CUSTOM WEBSITE SECTION
+   29PX WHITE EDGES
+========================================= */
+
+.custom-templates {
+    width: calc(100% - 58px);
+
+    margin: 29px auto;
+
+    padding: 35px;
+
+    background-color: var(--ivory);
+}
+
+
+
+
+/* =========================================
+   CUSTOM WEBSITE PREVIEW
+   SHOW THE FULL IMAGE
+========================================= */
+
+.custom-preview {
+    position: relative;
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 1.75 / 1;
+
+    overflow: hidden;
+    background-color: #ffffff;
+    padding: 0;
+}
+
+.custom-preview img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: contain;
+    object-position: center;
+
+    transition: transform 0.4s ease;
+}
+
+.custom-preview:hover img {
+    transform: scale(1.02);
+}
 /* =========================================
    CLOSING SECTION
 ========================================= */
@@ -530,7 +616,9 @@ body {
 }
 
 .closing a {
-    color:var(--white);
+    display: inline-block;
+
+    color: var(--white);
     text-decoration: none;
     background-color: var(--brown-light);
     padding: 15px 20px;
@@ -538,11 +626,14 @@ body {
     font-family: Arial, sans-serif;
     font-size: 13px;
     letter-spacing: 2px;
+
+    transition: 0.3s ease;
 }
 
 .closing a:hover {
     color: var(--blush);
 }
+
 
 /* =========================================
    FOOTER
@@ -570,6 +661,7 @@ footer span {
     color: var(--brown-light);
 }
 
+
 /* =========================================
    MOBILE RESPONSIVENESS
 ========================================= */
@@ -582,7 +674,7 @@ footer span {
         gap: 12px;
     }
 
-    .logo {
+    .header-content h1 {
         font-size: 23px;
     }
 
@@ -644,6 +736,23 @@ footer span {
         padding: 22px;
     }
 
+    /* CUSTOM SECTION - 18PX WHITE EDGES */
+
+    .custom-templates {
+        width: calc(100% - 36px);
+
+        margin: 18px auto;
+
+        padding: 25px 20px;
+
+        background-color: var(--ivory);
+    }
+
+    .custom-preview {
+        aspect-ratio: 1.5 / 1;
+        min-height: 230px;
+    }
+
     .closing {
         padding: 55px 18px;
     }
@@ -652,6 +761,7 @@ footer span {
         font-size: 22px;
     }
 }
+
 
 /* =========================================
    SMALL PHONES
@@ -676,6 +786,10 @@ footer span {
     }
 
     .preview {
+        min-height: 200px;
+    }
+
+    .custom-preview {
         min-height: 200px;
     }
 
