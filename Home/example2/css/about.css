@@ -1,0 +1,399 @@
+/* =========================================
+   WEDDING 2028 - COUPLES QUIZ
+========================================= */
+
+:root {
+    --pink-bg: #f8cecc;
+    --coral: #e99a96;
+    --coral-light: #f2b7b0;
+    --blue-gray: #8d9eaa;
+    --blue-gray-dark: #7c8490;
+    --white: #ffffff;
+    --ivory: #faf8f5;
+    --border: #eee8e2;
+    --brown: #665044;
+}
+
+/* =========================================
+   GENERAL PAGE STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--pink-bg);
+    font-family: Arial, sans-serif;
+    color: var(--brown);
+    line-height: 1.6;
+    padding: 0 35px;
+}
+
+main {
+    max-width: 1500px;
+    margin: 0 auto;
+    background-color: var(--white);
+    min-height: 80vh;
+}
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.navbar {
+    max-width: 1500px;
+    margin: 55px auto 0;
+    padding: 25px 55px;
+    background-color: var(--white);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    letter-spacing: 2px;
+    color: var(--brown);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--brown);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--coral);
+}
+
+/* =========================================
+   QUIZ SECTION
+========================================= */
+
+.quiz-section {
+    padding: 15px 30px;
+    background-color: var(--white);
+}
+
+.quiz-card {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 65px 70px;
+
+    background-color: var(--pink-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+/* =========================================
+   QUIZ INTRODUCTION
+========================================= */
+
+.itinerary-subtitle {
+    color: var(--blue-gray);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.quiz-card h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: var(--coral);
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.quiz-intro {
+    max-width: 600px;
+    margin: 0 auto 45px;
+    text-align: center;
+    color: var(--blue-gray-dark);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   QUIZ QUESTIONS
+========================================= */
+
+#couplesQuiz {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.quiz-question {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px 30px;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.quiz-question:hover {
+    border-color: var(--coral-light);
+    box-shadow: 0 4px 15px rgba(102, 80, 68, 0.05);
+}
+
+.quiz-question h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 400;
+    color: var(--brown);
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   ANSWER OPTIONS
+========================================= */
+
+.quiz-question label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 11px 14px;
+    margin: 5px 0;
+
+    color: var(--blue-gray-dark);
+    font-size: 15px;
+
+    background-color: var(--ivory);
+    border-radius: 6px;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.quiz-question label:hover {
+    background-color: #fcebea;
+    color: var(--brown);
+}
+
+.quiz-question input[type="radio"] {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    accent-color: var(--coral);
+    cursor: pointer;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.quiz-submit {
+    display: block;
+    width: fit-content;
+    min-width: 220px;
+
+    margin: 25px auto 0;
+    padding: 16px 32px;
+
+    background-color: var(--coral);
+    color: var(--white);
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.quiz-submit:hover {
+    background-color: var(--brown);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   QUIZ RESULTS
+========================================= */
+
+.quiz-result {
+    display: none;
+    margin-top: 35px;
+    padding: 35px 25px;
+
+    background-color: #fcebea;
+    border: 1px solid var(--coral-light);
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.quiz-result:not(:empty) {
+    display: block;
+}
+
+.quiz-result h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--coral);
+    margin-bottom: 12px;
+}
+
+.quiz-result p {
+    color: var(--blue-gray-dark);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 35px 20px;
+
+    background-color: var(--ivory);
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+}
+
+footer p {
+    color: var(--blue-gray-dark);
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 0 20px;
+    }
+
+    .navbar {
+        padding: 22px 30px;
+    }
+
+    .quiz-section {
+        padding: 65px 25px;
+    }
+
+    .quiz-card {
+        padding: 50px 40px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 0 10px;
+    }
+
+    .navbar {
+        margin-top: 20px;
+        padding: 22px 18px;
+
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 20px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .quiz-section {
+        padding: 40px 15px;
+    }
+
+    .quiz-card {
+        padding: 38px 18px;
+    }
+
+    .quiz-card h1 {
+        font-size: 36px;
+    }
+
+    .quiz-intro {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .quiz-question {
+        padding: 22px 17px;
+    }
+
+    .quiz-question h2 {
+        font-size: 18px;
+    }
+
+    .quiz-question label {
+        font-size: 14px;
+        padding: 11px 9px;
+    }
+
+    .quiz-submit {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .quiz-result {
+        padding: 28px 18px;
+    }
+
+    .quiz-result h2 {
+        font-size: 25px;
+    }
+
+    footer {
+        padding: 28px 15px;
+    }
+}
