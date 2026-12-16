@@ -1,5 +1,10 @@
 
-/* General Styling */
+
+/* =========================================
+   GENERAL STYLING
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
 
 * {
     margin: 0;
@@ -15,25 +20,13 @@ body {
     background-color: #ffffff;
     color: #4d382c;
     font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
 }
 
 
-/* Navigation */
-
-.header-content {
-    text-align: left;
-}
-
-.header-content h1 {
-    font-size: 1.8rem;
-    font-weight: normal;
-    letter-spacing: 1px;
-}
-
-.header-content p {
-    font-size: 0.8rem;
-    color: var(--brown-light);
-}
+/* =========================================
+   HEADER & NAVIGATION
+========================================= */
 
 .header {
     min-height: 82px;
@@ -45,39 +38,48 @@ body {
     border-bottom: 1px solid #eee5dc;
 }
 
-.logo {
+.header-content {
+    text-align: left;
+}
+
+.brand-name {
     font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: normal;
+    letter-spacing: 1px;
     color: #4d382c;
+    line-height: 1.3;
 }
 
-.heart {
-    font-size: 42px;
-    color: #bba48f;
-    vertical-align: middle;
+.header-content p {
+    font-size: 0.8rem;
+    color: #796052;
+    margin-top: 3px;
 }
 
-nav {
+.header nav {
     display: flex;
+    align-items: center;
     gap: 35px;
 }
 
-nav a {
+.header nav a {
     text-decoration: none;
     color: #4d382c;
     font-family: 'Playfair Display', serif;
     font-size: 17px;
     padding-bottom: 7px;
+    transition: 0.3s;
 }
 
-nav a:hover,
-nav a.active {
+.header nav a:hover {
     border-bottom: 1px solid #9a806d;
 }
 
 
-/* Hero Section */
+/* =========================================
+   HERO SECTION
+========================================= */
 
 .hero {
     min-height: 465px;
@@ -104,17 +106,19 @@ nav a.active {
     position: relative;
     z-index: 1;
     width: 55%;
+    max-width: 850px;
     padding: 65px 0 65px 10%;
 }
+
 .eyebrow {
     font-size: 12px;
     letter-spacing: 3px;
-    color:#665044;
+    color: #665044;
     font-weight: 600;
     margin-bottom: 18px;
 }
 
-h1 {
+.hero h1 {
     font-family: 'Playfair Display', serif;
     font-size: clamp(42px, 5vw, 68px);
     font-weight: 400;
@@ -127,39 +131,52 @@ h1 {
     font-style: italic;
     font-size: 19px;
     color: #78685c;
-    margin: 20px 0 30px;
+    margin: 20px 0 25px;
+}
+
+.hero-content > p:not(.eyebrow):not(.subtitle) {
+    font-size: 15px;
+    color: #66584e;
+    margin-bottom: 25px;
+    line-height: 1.8;
 }
 
 
-/* Buttons */
+/* =========================================
+   BUTTONS
+========================================= */
 
 .button {
     display: inline-block;
     padding: 14px 27px;
-    background-color: #A8DCAB ;
-    color: white;
+    background-color: #A8DCAB;
+    color: #ffffff;
     border-radius: 30px;
     text-decoration: none;
     font-family: 'Playfair Display', serif;
     font-size: 16px;
     transition: 0.3s;
+    border: none;
 }
 
 .button:hover {
     background-color: #6f5544;
+    transform: translateY(-2px);
 }
 
 
-/* Portfolio Section */
+/* =========================================
+   PORTFOLIO SECTION
+========================================= */
 
 .portfolio {
-    padding: 50px 20px;
+    padding: 65px 20px;
     text-align: center;
     background-color: #ffffff;
 }
 
 .portfolio-content {
-    max-width: 750px;
+    max-width: 850px;
     margin: auto;
 }
 
@@ -167,48 +184,131 @@ h2 {
     font-family: 'Playfair Display', serif;
     font-size: 36px;
     font-weight: 400;
-    margin-bottom: 10px;
+    line-height: 1.3;
+    color: #4d382c;
+    margin-bottom: 18px;
 }
 
-.portfolio p,
-.contact p {
+.portfolio p {
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 17px;
     color: #78685c;
     margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.portfolio p a {
+    color: #796052;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.portfolio p a:hover {
+    color: #A8A08C;
+}
+
+.portfolio .button {
+    margin-top: 12px;
 }
 
 
-/* Contact Section */
+/* =========================================
+   WEBSITE SERVICES SECTION
+========================================= */
+
+.services {
+    padding: 65px 20px;
+    background-color: #fbf8f4;
+    text-align: center;
+}
+
+.services-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.services h2 {
+    margin-bottom: 22px;
+}
+
+.services p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: #78685c;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.services p a {
+    color: #796052;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.services p a:hover {
+    color: #A8A08C;
+}
+
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
 
 .contact {
-    padding: 40px 20px 45px;
+    padding: 60px 20px 65px;
     text-align: center;
-    background-color: #fbf8f4;
+    background-color: #ffffff;
+}
+
+.contact h2 {
+    margin-bottom: 18px;
+}
+
+.contact p {
+    max-width: 750px;
+    margin: 0 auto 20px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: #78685c;
+    line-height: 1.8;
+}
+
+.contact .button {
+    margin: 10px 0 20px;
 }
 
 .email {
-    display: inline-block;
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
     font-family: 'Playfair Display', serif;
     font-size: 20px;
     text-decoration: none;
     color: #4d382c;
+    transition: 0.3s;
 }
 
 .email:hover {
+    color: #9a806d;
     text-decoration: underline;
 }
 
 
-/* Footer */
+/* =========================================
+   FOOTER
+========================================= */
 
 .footer {
-    min-height: 75px;
+    min-height: 85px;
     padding: 20px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
     background-color: #ffffff;
     color: #78685c;
     border-top: 1px solid #eee5dc;
@@ -230,28 +330,47 @@ h2 {
     text-decoration: none;
 }
 
+.footer a:hover {
+    color: #4d382c;
+    text-decoration: underline;
+}
 
-/* Mobile Responsive Design */
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
 
 @media (max-width: 768px) {
+
+    /* Header */
 
     .header {
         flex-direction: column;
         gap: 15px;
         padding: 20px;
+        text-align: center;
     }
 
-    .logo {
+    .header-content {
+        text-align: center;
+    }
+
+    .brand-name {
         font-size: 26px;
     }
 
-    nav {
-        gap: 20px;
+    .header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 22px;
     }
 
-    nav a {
+    .header nav a {
         font-size: 15px;
     }
+
+
+    /* Hero */
 
     .hero {
         flex-direction: column;
@@ -260,10 +379,12 @@ h2 {
 
     .hero-content {
         width: 100%;
+        max-width: none;
         padding: 55px 25px;
+        text-align: center;
     }
 
-    h1 {
+    .hero h1 {
         font-size: 43px;
     }
 
@@ -275,18 +396,86 @@ h2 {
         transform: none;
     }
 
+
+    /* Portfolio */
+
     .portfolio {
-        padding: 45px 20px;
+        padding: 50px 25px;
     }
+
+
+    /* Services */
+
+    .services {
+        padding: 50px 25px;
+    }
+
+
+    /* Contact */
+
+    .contact {
+        padding: 50px 25px;
+    }
+
+
+    /* Headings */
 
     h2 {
         font-size: 30px;
     }
 
+
+    /* Footer */
+
     .footer {
         flex-direction: column;
         gap: 12px;
         text-align: center;
+        padding: 25px 20px;
     }
 
 }
+
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 420px) {
+
+    .brand-name {
+        font-size: 24px;
+    }
+
+    .header nav {
+        gap: 12px 16px;
+    }
+
+    .header nav a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .portfolio p,
+    .services p,
+    .contact p {
+        font-size: 16px;
+    }
+
+    .email {
+        font-size: 17px;
+    }
+
+}
+
