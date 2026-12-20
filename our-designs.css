@@ -1,29 +1,33 @@
-
 /* =========================================
    HAPPILY HOSTED - OUR DESIGNS
 ========================================= */
 
 :root {
     --brown: #513c30;
-    --brown-light: #796052;
-
+    --brown-light: #6e5546;      /* darkened slightly for readable contrast */
     --white: #ffffff;
     --ivory: #faf7f3;
-
     --sage: #A5DDAA;
-    --sage-light: #dff0dd;
     --sage-hover: #8bcf94;
-
     --blush: #c9a58a;
     --border: #eee8e2;
+
+    --serif: "Playfair Display", Georgia, serif;
+    --body-serif: Georgia, "Times New Roman", serif;
+    --sans: "Helvetica Neue", Arial, sans-serif;
+
+    --gutter: clamp(20px, 5vw, 80px);
+    --max: 1180px;
 }
 
 
 /* =========================================
-   GENERAL
+   BASE
 ========================================= */
 
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -31,510 +35,326 @@
 
 html {
     scroll-behavior: smooth;
-    background-color: var(--white);
+    background: var(--white);
 }
 
 body {
-    width: 100%;
     min-height: 100vh;
-    background-color: var(--white);
+    background: var(--white);
     color: var(--brown);
-    font-family: Georgia, serif;
+    font-family: var(--body-serif);
     line-height: 1.6;
     overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--brown);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    left: 12px;
+    top: -60px;
+    z-index: 100;
+    background: var(--brown);
+    color: var(--white);
+    padding: 10px 16px;
+    font-family: var(--sans);
+    font-size: 14px;
+    text-decoration: none;
+    transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+    top: 12px;
 }
 
 
 /* =========================================
-   NAVIGATION
+   HEADER / NAVIGATION
 ========================================= */
 
 .site-header {
-    width: 100%;
-    min-height: 60px;
-    background: var(--white);
-    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 50;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 20px;
 
-    padding: 8px clamp(20px, 8vw, 140px);
+    padding: 12px var(--gutter);
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(6px);
 }
 
-.header-content h1 {
-    font-family: Georgia, serif;
-    font-size: 27px;
-    font-weight: normal;
-    color: var(--brown);
-}
-
-.header-content p {
-    font-family: Arial, sans-serif;
-    font-size: 11px;
-    color: var(--brown-light);
-}
-
-.logo {
-    font-family: Georgia, serif;
-    font-size: 27px;
-    color: var(--brown);
+.brand {
+    display: flex;
+    flex-direction: column;
     text-decoration: none;
+    color: var(--brown);
+}
+
+.brand-name {
+    font-family: var(--serif);
+    font-size: 26px;
+    line-height: 1.2;
     white-space: nowrap;
 }
 
-.logo span {
+.heart {
     color: var(--blush);
-    font-size: 29px;
+}
+
+.brand-tag {
+    font-family: var(--sans);
+    font-size: 11px;
+    color: var(--brown-light);
 }
 
 .main-nav {
     display: flex;
     align-items: center;
-    gap: 38px;
+    gap: 34px;
 }
 
 .main-nav a {
     color: var(--brown);
     text-decoration: none;
+    font-family: var(--sans);
     font-size: 14px;
-    padding: 5px 0;
-    transition: 0.3s;
+    padding: 6px 0;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.25s ease;
 }
 
 .main-nav a:hover,
 .main-nav a.active {
-    border-bottom: 1px solid var(--blush);
+    border-bottom-color: var(--blush);
 }
 
 
 /* =========================================
-   MAIN COLLECTION BACKGROUND
-========================================= */
-
-.container {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0 clamp(22px, 2.3vw, 40px);
-    background: var(--white);
-}
-
-
-/* =========================================
-   INTRODUCTION - FLORAL BACKGROUND
+   INTRO (FLORAL HERO)
 ========================================= */
 
 .intro {
-    width: calc(100% + 2 * clamp(22px, 2.3vw, 40px));
+    position: relative;
+    text-align: center;
+    padding: clamp(60px, 9vw, 100px) var(--gutter) clamp(55px, 7vw, 80px);
 
-    margin: 0 0 40px;
-    margin-left: calc(-1 * clamp(22px, 2.3vw, 40px));
-
-    padding: 70px 25px;
-
-    background-image: url(
-        "images/White Lily Floral Bokeh Banner.png"
-    );
-
+    background-color: var(--white);
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.55)),
+        url("images/White Lily Floral Bokeh Banner.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
-    text-align: center;
+    border-bottom: 1px solid var(--border);
 }
 
 .intro .eyebrow {
-    color: var(--brown);
-    font-family: Arial, sans-serif;
-    font-size: 10px;
-    letter-spacing: 3px;
-    font-weight: 500;
-    margin-bottom: 17px;
-}
-
-.intro h2 {
-    font-size: clamp(38px, 4vw, 52px);
-    font-weight: normal;
-    color: var(--brown);
-}
-
-.intro > p:last-child {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
     color: var(--brown-light);
+    margin-bottom: 18px;
+}
+
+.intro h1 {
+    max-width: 880px;
+    margin: 0 auto;
+    font-family: var(--serif);
+    font-size: clamp(32px, 4.4vw, 52px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--brown);
+}
+
+.intro h1::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 2px;
+    background: var(--blush);
+    margin: 26px auto 0;
+}
+
+.intro-description {
+    max-width: 720px;
+    margin: 28px auto 0;
+}
+
+.intro-description p {
+    font-family: var(--sans);
     font-size: 15px;
-    font-style: italic;
-    margin: 15px auto 0;
-    max-width: 750px;
+    line-height: 1.85;
+    color: var(--brown-light);
+    margin-top: 16px;
 }
 
-
-/* =========================================
-   BUSINESS WEBSITE CARD
-========================================= */
-
-.business-card {
-    max-width: 1500px;
-    margin: 0 auto 75px;
-
-    background: rgba(255, 255, 255, 0.72);
-    border: 1px solid rgba(255, 255, 255, 0.8);
-
-    padding: 35px 40px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 25px;
+.intro-description p:first-child {
+    margin-top: 0;
 }
 
-.business-card h3 {
-    font-size: 27px;
-    font-weight: normal;
+.intro-description a {
     color: var(--brown);
+    text-decoration: underline;
+    text-decoration-color: var(--blush);
+    text-underline-offset: 3px;
+    transition: text-decoration-color 0.2s ease;
 }
 
-.business-card p:not(.eyebrow) {
-    color: var(--brown-light);
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    margin-top: 7px;
-}
-
-
-/* =========================================
-   OUTLINE BUTTON
-========================================= */
-
-.outline-button {
-    display: inline-block;
-
-    border: 1px solid var(--brown-light);
-    background: transparent;
-    color: var(--brown-light);
-
-    text-decoration: none;
-    padding: 13px 25px;
-
-    font-size: 13px;
-    white-space: nowrap;
-
-    transition: 0.3s ease;
-}
-
-.outline-button:hover {
-    background: var(--brown-light);
-    color: var(--white);
+.intro-description a:hover {
+    text-decoration-color: var(--brown);
 }
 
 
 /* =========================================
-   TEMPLATE SECTION - IVORY BACKGROUND
+   TEMPLATE SECTIONS
 ========================================= */
 
 .templates {
-    width: 100%;
-    max-width: none;
-
-    margin: 0 auto 40px;
-
-    padding: 35px;
-
+    max-width: calc(var(--max) + 2 * var(--gutter));
+    margin: 40px auto 0;
+    padding: clamp(28px, 4vw, 48px) var(--gutter);
     background: var(--ivory);
 }
 
+.custom-templates {
+    margin-top: 0;
+}
 
-/* =========================================
-   TEMPLATE SECTION HEADING
-========================================= */
+/* Full-width ivory bands behind a centered content column */
+.templates,
+.closing {
+    max-width: none;
+}
+
+.templates > * {
+    max-width: var(--max);
+    margin-left: auto;
+    margin-right: auto;
+}
 
 .section-heading {
-    width: 100%;
-    margin: 0 auto 28px;
-    padding: 5px 0 0;
+    margin-bottom: 28px;
+}
 
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    gap: 15px;
+.section-heading .eyebrow,
+.card-title .eyebrow {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--brown-light);
+    margin-bottom: 6px;
 }
 
 .section-heading h2 {
-    font-size: clamp(32px, 4vw, 46px);
-    font-weight: normal;
+    font-family: var(--serif);
+    font-size: clamp(28px, 3.6vw, 40px);
+    font-weight: 400;
+    line-height: 1.2;
     color: var(--brown);
 }
-
-.section-heading .eyebrow {
-    color: var(--brown);
-    font-family: Arial, sans-serif;
-    font-size: 10px;
-    letter-spacing: 3px;
-    font-weight: 500;
-    margin-bottom: 8px;
-}
-
-.template-count {
-    font-family: Arial, sans-serif;
-    font-size: 10px;
-    letter-spacing: 2px;
-    color: var(--brown-light);
-    padding-bottom: 8px;
-    white-space: nowrap;
-}
-
-
-/* =========================================
-   TEMPLATE GRID
-========================================= */
 
 .template-grid {
-    width: 100%;
-    max-width: 1600px;
-    margin: 0 auto;
-
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
 }
 
+/* A lone card (custom section) stays a sensible width */
+.custom-templates .template-grid {
+    grid-template-columns: minmax(0, 560px);
+}
+
 
 /* =========================================
-   TEMPLATE CARDS
+   CARDS
 ========================================= */
 
 .template-card {
+    display: flex;
+    flex-direction: column;
     background: var(--white);
     border: 1px solid rgba(81, 60, 48, 0.08);
-
-    overflow: hidden;
-
     box-shadow: 0 8px 25px rgba(81, 60, 48, 0.06);
-
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .template-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-4px);
     box-shadow: 0 15px 35px rgba(81, 60, 48, 0.12);
 }
 
-
-/* =========================================
-   TEMPLATE PREVIEWS
-========================================= */
-
-.preview {
-    width: 100%;
-    aspect-ratio: 1.75 / 1;
-    min-height: 260px;
-
-    position: relative;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-    overflow: hidden;
-
-    text-decoration: none !important;
-    color: inherit;
-}
-
-.preview:link,
-.preview:visited,
-.preview:hover,
-.preview:active,
-.preview h3,
-.preview span {
-    text-decoration: none !important;
-}
-
-
-/* =========================================
-   TEMPLATE ONE - EVERMORE
-========================================= */
-
-.preview-one {
-    background-color: #f1eee7;
-
-    background-image: url(
-        "images/Golden-Hour Mountain Meadow Kiss.png"
-    );
-
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-
-/* =========================================
-   TEMPLATE TWO - BLOOM
-========================================= */
-
-.preview-two {
-    background-color: #f8d9d5;
-
-    background-image: url(
-        "images/Peach Blooms and Eucalyptus Corners.png"
-    );
-
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-
-/* =========================================
-   PREVIEW TEXT
-========================================= */
-
-.preview-content {
-    position: relative;
-    z-index: 2;
-    padding: 15px;
-}
-
-.preview-small {
-    display: block;
-
-    font-family: Arial, sans-serif;
-    font-size: 10px;
-    letter-spacing: 2px;
-
-    color: var(--brown-light);
-    margin-bottom: 12px;
-}
-
-.preview-content h3 {
-    font-size: clamp(30px, 3vw, 46px);
-    font-weight: normal;
-    color: var(--brown);
-}
-
-.preview-one .preview-content h3 {
-    color: #FFF8F0;
-}
-
-.preview-one .preview-content span {
-    color: #FFF8F0;
-}
-
-.preview-two .preview-content h3 {
-    color: #0a0101;
-}
-
-.preview-date {
-    display: block;
-
-    font-family: Arial, sans-serif;
-    font-size: 9px;
-    letter-spacing: 2px;
-
-    color: var(--brown-light);
-    margin-top: 15px;
-}
-
-
-/* =========================================
-   PREVIEW LABELS
-========================================= */
-
-.preview-label {
-    position: absolute;
-    top: 18px;
-    left: 18px;
-    z-index: 3;
-
-    background: rgba(255, 255, 255, 0.94);
-    padding: 8px 12px;
-
-    font-family: Arial, sans-serif;
-    font-size: 9px;
-    letter-spacing: 1.5px;
-
-    color: var(--brown);
-}
-
-.preview-bottom {
-    position: absolute;
-    bottom: 15px;
-    z-index: 2;
-
-    font-family: Arial, sans-serif;
-    font-size: 9px;
-    letter-spacing: 2px;
-
-    color: var(--brown-light);
-}
-
-
-/* =========================================
-   TEMPLATE DETAILS
-========================================= */
-
 .card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
     padding: 28px;
-    background: var(--white);
 }
 
 .card-title {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
     gap: 12px;
 }
 
 .card-title h3 {
-    font-size: clamp(20px, 2vw, 27px);
-    font-weight: normal;
+    font-family: var(--serif);
+    font-size: clamp(21px, 2vw, 26px);
+    font-weight: 400;
+    line-height: 1.25;
     color: var(--brown);
 }
 
 .card-content > p {
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.75;
     color: var(--brown-light);
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    margin: 13px 0 23px;
+    margin: 14px 0 24px;
 }
 
-
-/* =========================================
-   TEMPLATE STATUS
-========================================= */
-
 .status {
-    color: #66866a;
+    flex-shrink: 0;
     background: #edf6ed;
-
+    color: #4f7253;
     padding: 6px 10px;
-
-    font-family: Arial, sans-serif;
-    font-size: 9px;
+    font-family: var(--sans);
+    font-size: 11px;
     white-space: nowrap;
 }
 
-
-/* =========================================
-   TEMPLATE BUTTONS
-========================================= */
-
 .view-button {
     display: block;
-    text-align: center;
-
+    margin-top: auto;
     padding: 15px;
-
+    text-align: center;
+    text-decoration: none;
+    font-family: var(--sans);
+    font-size: 14px;
+    letter-spacing: 0.5px;
     background: var(--brown-light);
     color: var(--white);
-
-    text-decoration: none;
-    font-size: 13px;
-    letter-spacing: 0.5px;
-
-    transition: 0.3s ease;
+    transition: background 0.25s ease, color 0.25s ease;
 }
 
 .view-button:hover {
@@ -544,94 +364,174 @@ body {
 
 
 /* =========================================
-   CUSTOM WEBSITE SECTION
-   29PX WHITE EDGES
+   PREVIEWS
 ========================================= */
 
-.custom-templates {
-    width: calc(100% - 58px);
-
-    margin: 29px auto;
-
-    padding: 35px;
-
-    background-color: var(--ivory);
-}
-
-
-
-
-/* =========================================
-   CUSTOM WEBSITE PREVIEW
-   SHOW THE FULL IMAGE
-========================================= */
-
-.custom-preview {
+.preview {
     position: relative;
-    display: block;
-
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 100%;
     aspect-ratio: 1.75 / 1;
-
+    min-height: 240px;
     overflow: hidden;
-    background-color: #ffffff;
-    padding: 0;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.preview-one {
+    background-color: #f1eee7;
+    background-image: url("images/Golden-Hour Mountain Meadow Kiss.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.preview-two {
+    background-color: #f8d9d5;
+    background-image: url("images/Peach Blooms and Eucalyptus Corners.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.preview-label {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 3;
+    background: rgba(255, 255, 255, 0.94);
+    padding: 7px 12px;
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--brown);
+}
+
+.preview-content {
+    position: relative;
+    z-index: 2;
+    padding: 15px;
+}
+
+.preview-small,
+.preview-date {
+    display: block;
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.preview-small {
+    margin-bottom: 10px;
+}
+
+.preview-date {
+    margin-top: 14px;
+}
+
+.preview-names {
+    display: block;
+    font-family: var(--serif);
+    font-size: clamp(30px, 3vw, 44px);
+    line-height: 1.15;
+}
+
+/* Template 1 text sits on a dark photo */
+.preview-one .preview-content {
+    color: #fff8f0;
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* Template 2 text sits on a light floral frame */
+.preview-two .preview-content {
+    color: #1a0f0a;
+}
+
+/* Custom site screenshot */
+.custom-preview {
+    background: var(--white);
 }
 
 .custom-preview img {
     position: absolute;
     inset: 0;
-
     width: 100%;
     height: 100%;
-
-    display: block;
-
     object-fit: contain;
     object-position: center;
-
     transition: transform 0.4s ease;
 }
 
 .custom-preview:hover img {
     transform: scale(1.02);
 }
+
+
 /* =========================================
-   CLOSING SECTION
+   CLOSING CALL TO ACTION
 ========================================= */
 
 .closing {
-    width: 100%;
+    margin-top: 40px;
+    padding: clamp(55px, 8vw, 80px) var(--gutter);
     text-align: center;
-
-    padding: 75px 20px;
     background: var(--ivory);
 }
 
-.closing p {
-    font-size: 28px;
-    color: var(--brown-light);
-    margin-bottom: 15px;
-    margin-top: 7px;
+.closing h2 {
+    font-family: var(--serif);
+    font-size: clamp(26px, 3.4vw, 36px);
+    font-weight: 400;
+    color: var(--brown);
+    margin-bottom: 28px;
 }
 
-.closing a {
+.closing-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.closing-actions a {
     display: inline-block;
-
-    color: var(--white);
+    padding: 15px 28px;
     text-decoration: none;
-    background-color: var(--brown-light);
-    padding: 15px 20px;
-
-    font-family: Arial, sans-serif;
+    font-family: var(--sans);
     font-size: 13px;
-    letter-spacing: 2px;
-
-    transition: 0.3s ease;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
-.closing a:hover {
-    color: var(--blush);
+.closing-primary {
+    background: var(--brown-light);
+    color: var(--white);
+    border: 1px solid var(--brown-light);
+}
+
+.closing-primary:hover {
+    background: var(--sage);
+    border-color: var(--sage);
+    color: var(--brown);
+}
+
+.closing-secondary {
+    background: transparent;
+    color: var(--brown-light);
+    border: 1px solid var(--brown-light);
+}
+
+.closing-secondary:hover {
+    background: var(--brown-light);
+    color: var(--white);
 }
 
 
@@ -640,125 +540,100 @@ body {
 ========================================= */
 
 footer {
-    width: 100%;
     text-align: center;
-
-    padding: 30px;
+    padding: 34px 20px;
     background: var(--white);
-
     border-top: 1px solid var(--border);
 }
 
-footer p {
-    font-size: 20px;
+.footer-brand {
+    font-family: var(--serif);
+    font-size: 22px;
     color: var(--brown);
 }
 
-footer span {
-    font-family: Arial, sans-serif;
-    font-size: 9px;
-    letter-spacing: 2px;
+.footer-tag,
+.footer-copy {
+    font-family: var(--sans);
     color: var(--brown-light);
+}
+
+.footer-tag {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+.footer-copy {
+    font-size: 12px;
+    margin-top: 16px;
 }
 
 
 /* =========================================
-   MOBILE RESPONSIVENESS
+   TABLET / MOBILE
 ========================================= */
 
 @media (max-width: 800px) {
 
     .site-header {
-        padding: 12px 20px;
+        position: static;
         flex-direction: column;
-        gap: 12px;
+        gap: 10px;
+        padding: 14px 20px;
+        text-align: center;
     }
 
-    .header-content h1 {
+    .brand {
+        align-items: center;
+    }
+
+    .brand-name {
         font-size: 23px;
     }
 
     .main-nav {
-        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 22px;
     }
 
     .main-nav a {
-        font-size: 12px;
-    }
-
-    .container {
-        padding: 0 18px;
-    }
-
-    .intro {
-        width: calc(100% + 36px);
-        margin-left: -18px;
-        margin-bottom: 25px;
-        padding: 55px 20px;
-
-        background-position: center;
-    }
-
-    .intro h2 {
-        font-size: 36px;
-    }
-
-    .business-card {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 25px;
-        margin-bottom: 50px;
+        font-size: 13px;
     }
 
     .templates {
-        margin: 0 auto 15px;
-        padding: 25px 20px;
+        margin-top: 24px;
+        padding: 28px 20px;
     }
 
-    .section-heading {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 5px;
-        margin-bottom: 22px;
+    .custom-templates {
+        margin-top: 0;
     }
 
-    .template-grid {
+    .template-grid,
+    .custom-templates .template-grid {
         grid-template-columns: 1fr;
-        gap: 25px;
+        gap: 24px;
     }
 
     .preview {
         aspect-ratio: 1.5 / 1;
-        min-height: 230px;
+        min-height: 220px;
     }
 
     .card-content {
         padding: 22px;
     }
 
-    /* CUSTOM SECTION - 18PX WHITE EDGES */
-
-    .custom-templates {
-        width: calc(100% - 36px);
-
-        margin: 18px auto;
-
-        padding: 25px 20px;
-
-        background-color: var(--ivory);
-    }
-
-    .custom-preview {
-        aspect-ratio: 1.5 / 1;
-        min-height: 230px;
-    }
-
     .closing {
-        padding: 55px 18px;
+        margin-top: 24px;
     }
 
-    .closing p {
-        font-size: 22px;
+    .closing-actions a {
+        width: 100%;
+        max-width: 340px;
     }
 }
 
@@ -769,32 +644,47 @@ footer span {
 
 @media (max-width: 400px) {
 
+    .brand-tag {
+        font-size: 10px;
+    }
+
     .main-nav {
-        gap: 18px;
+        gap: 6px 16px;
     }
 
     .main-nav a {
-        font-size: 11px;
-    }
-
-    .intro h2 {
-        font-size: 30px;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
+        font-size: 12px;
     }
 
     .preview {
-        min-height: 200px;
-    }
-
-    .custom-preview {
-        min-height: 200px;
+        min-height: 190px;
     }
 
     .card-title {
         flex-direction: column;
         align-items: flex-start;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+
+    .template-card:hover,
+    .custom-preview:hover img {
+        transform: none;
     }
 }
