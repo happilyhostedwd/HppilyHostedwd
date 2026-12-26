@@ -1,0 +1,100 @@
+/* Used only by custom-website.html, so other pages are not affected. */
+
+/* Colors and fonts: edit here to restyle the page */
+:root{--ink:#122f3a;--paper:#fff;--tint:#e9f3f1;--teal:#17666a;--sun:#ffc247;
+  --head:'Bricolage Grotesque',Arial,sans-serif;--body:'Figtree',Arial,sans-serif}
+
+/* Base */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:1.05rem/1.65 var(--body);color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--teal)}
+h1,h2,h3{font-family:var(--head);line-height:1.12}
+h1{font-size:clamp(2.4rem,5.5vw,4.3rem);margin-bottom:1rem}
+h2{font-size:clamp(1.8rem,3.5vw,2.7rem);margin-bottom:1rem}
+h3{font-size:1.25rem;margin-bottom:.4rem}
+
+/* Keyboard access */
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+.skip-link,.sr-only{position:absolute;left:-9999px}
+.skip-link:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:2}
+
+/* Header, navigation and footer */
+.site-header,.site-footer{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;padding:1.1rem max(5vw,calc((100% - 1140px)/2))}
+.brand{text-decoration:none;color:var(--ink)}
+.brand-name{display:block;font:700 1.4rem var(--head)}
+.brand-tag{font-size:.8rem}
+nav{display:flex;flex-wrap:wrap;gap:1.4rem}
+nav a{color:inherit;font-weight:600;text-decoration:none;padding:.3rem 0}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.site-footer{background:var(--tint)}
+
+/* Page sections: content is held to 1140px */
+.band{padding:clamp(3rem,7vw,5.5rem) max(5vw,calc((100% - 1140px)/2))}
+.intro{max-width:65ch;margin-bottom:2rem}
+.tint{background:var(--tint)}
+.dark{background:var(--ink);color:#fff}
+.dark a:not(.button){color:var(--sun)}
+
+/* Buttons */
+.button{display:inline-block;background:var(--sun);color:var(--ink);font-weight:600;text-decoration:none;padding:.8rem 1.4rem;border:2px solid var(--sun);border-radius:8px}
+.button:hover{background:var(--ink);color:#fff;border-color:#fff}
+.outline{background:transparent;border-color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+
+/* Hero with browser-window preview */
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem;align-items:center;background:var(--tint)}
+.browser{background:var(--ink);color:#fff;border-radius:14px;padding:2.2rem .6rem .6rem;position:relative;box-shadow:18px 18px 0 var(--sun)}
+.browser::before{content:"● ● ●";position:absolute;top:.5rem;left:.9rem;font-size:.65rem;letter-spacing:3px}
+.browser figcaption{font-size:.9rem;padding:.6rem .3rem 0}
+
+/* Website types and benefits */
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem}
+.types article{border-top:4px solid var(--teal);padding-top:1rem}
+
+/* Portfolio: each new project stacks automatically */
+.portfolio{display:grid;gap:3rem;margin:2rem 0}
+.project{display:grid;grid-template-columns:1.6fr 1fr;gap:2.5rem;align-items:center}
+.project img{width:100%;aspect-ratio:1895/837;object-fit:cover;object-position:top;border-radius:10px;transition:transform .25s}
+.project a:hover img{transform:translateY(-6px)}
+.project p{margin-bottom:1.4rem}
+
+/* Feature list */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:3rem;list-style:none}
+.features li{padding:.8rem 0;border-bottom:1px solid #bbd5d1}
+.features li::before{content:"✓";color:var(--teal);font-weight:700;margin-right:.7rem}
+
+/* Process steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1.2rem;list-style:none;counter-reset:step;margin-top:2rem}
+.steps li{counter-increment:step;border-top:3px dashed var(--teal);padding-top:1rem}
+.steps li::before{content:counter(step);display:grid;place-items:center;width:2.8rem;height:2.8rem;border-radius:50%;background:var(--sun);font:700 1.3rem var(--head);margin-bottom:.8rem}
+
+/* Pricing preview */
+.pricing{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;background:var(--sun)}
+.price{font:700 clamp(2rem,4vw,3.2rem)/1.15 var(--head)}
+.pricing ul{margin:.6rem 0 1.5rem 1.2rem}
+.pricing .button{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* FAQ */
+.faq details{max-width:800px;border-bottom:1px solid #bbd5d1;padding:1rem 0}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{padding-top:.6rem}
+
+/* Final call to action */
+.closing{text-align:center}
+.closing p{margin-bottom:1.6rem}
+
+/* Tablet */
+@media(max-width:900px){
+  .hero,.project,.pricing{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+/* Mobile */
+@media(max-width:560px){
+  .steps{grid-template-columns:1fr}
+  .button{width:100%;text-align:center}
+  .browser{box-shadow:8px 8px 0 var(--sun)}
+}
+/* Reduced motion */
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
